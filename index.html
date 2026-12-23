@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Port Gulf Hollow Field Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <p class="kicker">B-Side Radio presents</p>
+  <h1>Port Gulf Hollow<br>Field Guide</h1>
+  <p class="lede">Hi! I'm Amy. This is my notebook of everything I've heard, seen, sniffed and mostly misidentified around the Hollow. Pull up a pier post and look around.</p>
+  <nav>
+    <a href="#entries">Entries</a>
+    <a href="#prints">Print Stride</a>
+    <a href="#sounds">Sounds</a>
+    <a href="#log">Field Log</a>
+  </nav>
+</header>
+
+<main>
+  <section id="entries">
+    <h2>Field Entries</h2>
+    <p class="note">Filter by what I think it is, or just scroll. Everything here is observed by me, so take it with a grain of Gulf salt.</p>
+    <div class="filters" role="group" aria-label="Filter entries">
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="woods">Cryptid Woods</button>
+      <button class="chip" data-filter="pier">Pier</button>
+      <button class="chip" data-filter="plants">Plants</button>
+      <button class="chip" data-filter="sea">Sea</button>
+    </div>
+    <div class="grid" id="entry-grid"></div>
+  </section>
+
+  <section id="prints">
+    <h2>Print Stride Table</h2>
+    <p class="note">Tracks I found on the woods path. Stride is the distance between prints, in my own paw-and-claw measurements. Use the table, then decide for yourself.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Print</th><th>Stride (cm)</th><th>Toes</th><th>Where</th><th>My guess</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Three-toe, deep</td><td>38</td><td>3 + claw</td><td>Trestle mud</td><td>Me, after the jump</td></tr>
+          <tr><td>Long hind, shallow</td><td>62</td><td>4</td><td>Creek edge</td><td>Heron, probably</td></tr>
+          <tr><td>Hand-like, five</td><td>21</td><td>5</td><td>By the pines</td><td>Raccoon</td></tr>
+          <tr><td>Rain-soaked, blurred</td><td>24</td><td>5 (smeared)</td><td>Woods path</td><td>Raccoon, rain-soaked</td></tr>
+          <tr><td>Hoof-ish, paired</td><td>48</td><td>2</td><td>Goatman bridge side</td><td>Unconfirmed. Leave a snack.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="sounds">
+    <h2>Sound Notes</h2>
+    <ul class="notes">
+      <li><strong>Pine knock.</strong> A hollow tap-tap-tap that comes down the trunks when the wind lets go. Sounds like someone knocking on a door that isn't there.</li>
+      <li><strong>Hiss.</strong> A long, soft hiss from the reeds after dusk. Turned out to be the tide going out over shell. Still, I keep the note.</li>
+      <li><strong>Studio window hum.</strong> The glass hums at a low pitch when the wind hits the Futuro's curve. I tuned a synth pad to match it. It is in my next loop.</li>
+    </ul>
+  </section>
+
+  <section id="log">
+    <h2>Field Log</h2>
+    <p class="note">Shadows on the grass path, by the hour. The pines walk slowly across the grass like they're looking for something they dropped.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Hour</th><th>Shadow position</th><th>Mood</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>7:00</td><td>Long, west, reaching for the dunes</td><td>Sleepy</td></tr>
+          <tr><td>10:00</td><td>Short, pooled under the trunks</td><td>Calm</td></tr>
+          <tr><td>13:00</td><td>Almost gone, just rings</td><td>Hot, hat on</td></tr>
+          <tr><td>16:00</td><td>Crossing the path, eastbound</td><td>Snacky</td></tr>
+          <tr><td>19:00</td><td>Stretched to the trestle</td><td>Listening for the red eyes</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Recorded from the Futuro, Port Gulf Hollow. Broadcast on B-Side Radio, "Static on the Pier."</p>
+  <p>More of my world at <a href="https://amys.town" target="_blank" rel="noopener">amys.town</a></p>
+</footer>
+
+<script src="entries.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
